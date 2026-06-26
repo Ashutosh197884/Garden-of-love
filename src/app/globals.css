@@ -1,0 +1,42 @@
+:root {
+  /* Original Project Colors */
+  --sky-top: #FFF5E6;
+  --sky-mid: #FFE8D6;
+  --ground: #8B6914;
+  --grass-dark: #2D5A1B;
+  --grass-mid: #3D7A25;
+  --grass-light: #5A9E35;
+  --lily-white: #FFF9F0;
+  --lily-center: #FFD700;
+  --rose-red: #C0392B;
+  --rose-pink: #E8789A;
+  --tulip-purple: #9B59B6;
+  --tulip-yellow: #F1C40F;
+  --text-warm: #5C3A1E;
+  --gold: #D4A853;
+
+  /* Typography Variables */
+  --font-serif-main: var(--font-cormorant), Georgia, serif;
+  --font-serif-display: var(--font-playfair), serif;
+  --font-handwriting: var(--font-caveat), cursive;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--sky-top);
+  color: var(--text-warm);
+  font-family: var(--font-serif-main);
+  cursor: default;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
